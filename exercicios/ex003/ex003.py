@@ -1,3 +1,4 @@
+from rich import inspect
 class ContaBancaria:
     """
     Cria uma conta bancária e permite fazer saques e depósitos
@@ -26,3 +27,4 @@ c1 = ContaBancaria(112, "Gustavo", 3000)
 c1.depositar(500)
 c1.sacar(3501)
 print(c1)
+inspect(c1)
